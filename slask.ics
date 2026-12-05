@@ -134,4 +134,125 @@ DESCRIPTION:Orlen Ekstraliga (Frauen)\, 11. Spieltag\, Heimspiel.\nErgebnis
   1:1.\nQuelle: http://www.90minut.pl/liga/1/liga14769.html
 TRANSP:TRANSPARENT
 END:VEVENT
+BEGIN:VEVENT
+UID:2026-2027-slask-wroclaw-uj-krakow@slask-kalender
+DTSTAMP:20260801T000000Z
+DTSTART;TZID=Europe/Warsaw:20270220T120000
+DTEND;TZID=Europe/Warsaw:20270220T140000
+SUMMARY:Śląsk Wrocław – UJ Kraków (Frauen\, Termin offen)
+DESCRIPTION:Orlen Ekstraliga (Frauen)\, 12. Spieltag\, Heimspiel.\nAnstoßz
+ eit noch nicht veröffentlicht – 12:00 ist Platzhalter.\nQuelle: http://
+ www.90minut.pl/liga/1/liga14769.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-2027-uks-sms-lodz-slask-wroclaw@slask-kalender
+DTSTAMP:20260801T000000Z
+DTSTART;TZID=Europe/Warsaw:20270313T120000
+DTEND;TZID=Europe/Warsaw:20270313T140000
+SUMMARY:UKS SMS Łódź – Śląsk Wrocław (Frauen\, Termin offen)
+DESCRIPTION:Orlen Ekstraliga (Frauen)\, 13. Spieltag\, Auswärtsspiel.\nAns
+ toßzeit noch nicht veröffentlicht – 12:00 ist Platzhalter.\nQuelle: ht
+ tp://www.90minut.pl/liga/1/liga14769.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-2027-aplg-gdansk-slask-wroclaw@slask-kalender
+DTSTAMP:20260801T000000Z
+DTSTART;TZID=Europe/Warsaw:20270320T120000
+DTEND;TZID=Europe/Warsaw:20270320T140000
+SUMMARY:APLG Gdańsk – Śląsk Wrocław (Frauen\, Termin offen)
+DESCRIPTION:Orlen Ekstraliga (Frauen)\, 14. Spieltag\, Auswärtsspiel.\nAns
+ toßzeit noch nicht veröffentlicht – 12:00 ist Platzhalter.\nQuelle: ht
+ tp://www.90minut.pl/liga/1/liga14769.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-2027-slask-wroclaw-pogon-szczecin@slask-kalender
+DTSTAMP:20260801T000000Z
+DTSTART;TZID=Europe/Warsaw:20270327T120000
+DTEND;TZID=Europe/Warsaw:20270327T140000
+SUMMARY:Śląsk Wrocław – Pogoń Szczecin (Frauen\, Termin offen)
+DESCRIPTION:Orlen Ekstraliga (Frauen)\, 15. Spieltag\, Heimspiel.\nAnstoßz
+ eit noch nicht veröffentlicht – 12:00 ist Platzhalter.\nQuelle: http://
+ www.90minut.pl/liga/1/liga14769.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-2027-rekord-bielsko-biala-slask-wroclaw@slask-kalender
+DTSTAMP:20260801T000000Z
+DTSTART;TZID=Europe/Warsaw:20270403T120000
+DTEND;TZID=Europe/Warsaw:20270403T140000
+SUMMARY:Rekord Bielsko-Biała – Śląsk Wrocław (Frauen\, Termin offen)
+DESCRIPTION:Orlen Ekstraliga (Frauen)\, 16. Spieltag\, Auswärtsspiel.\nAns
+ toßzeit noch nicht veröffentlicht – 12:00 ist Platzhalter.\nQuelle: ht
+ tp://www.90minut.pl/liga/1/liga14769.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-2027-lech-uam-poznan-slask-wroclaw@slask-kalender
+DTSTAMP:20260801T000000Z
+DTSTART;TZID=Europe/Warsaw:20270410T120000
+DTEND;TZID=Europe/Warsaw:20270410T140000
+SUMMARY:Lech/UAM Poznań – Śląsk Wrocław (Frauen\, Termin offen)
+DESCRIPTION:Orlen Ekstraliga (Frauen)\, 17. Spieltag\, Auswärtsspiel.\nAns
+ toßzeit noch nicht veröffentlicht – 12:00 ist Platzhalter.\nQuelle: ht
+ tp://www.90minut.pl/liga/1/liga14769.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-2027-czarni-sosnowiec-slask-wroclaw@slask-kalender
+DTSTAMP:20260801T000000Z
+DTSTART;TZID=Europe/Warsaw:20270428T120000
+DTEND;TZID=Europe/Warsaw:20270428T140000
+SUMMARY:Czarni Sosnowiec – Śląsk Wrocław (Frauen\, Termin offen)
+DESCRIPTION:Orlen Ekstraliga (Frauen)\, 18. Spieltag\, Auswärtsspiel.\nAns
+ toßzeit noch nicht veröffentlicht – 12:00 ist Platzhalter.\nQuelle: ht
+ tp://www.90minut.pl/liga/1/liga14769.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-2027-slask-wroclaw-sleza-wroclaw@slask-kalender
+DTSTAMP:20260801T000000Z
+DTSTART;TZID=Europe/Warsaw:20270508T120000
+DTEND;TZID=Europe/Warsaw:20270508T140000
+SUMMARY:Śląsk Wrocław – Ślęza Wrocław (Frauen\, Termin offen)
+DESCRIPTION:Orlen Ekstraliga (Frauen)\, 19. Spieltag\, Heimspiel.\nAnstoßz
+ eit noch nicht veröffentlicht – 12:00 ist Platzhalter.\nQuelle: http://
+ www.90minut.pl/liga/1/liga14769.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-2027-gks-katowice-slask-wroclaw@slask-kalender
+DTSTAMP:20260801T000000Z
+DTSTART;TZID=Europe/Warsaw:20270515T120000
+DTEND;TZID=Europe/Warsaw:20270515T140000
+SUMMARY:GKS Katowice – Śląsk Wrocław (Frauen\, Termin offen)
+DESCRIPTION:Orlen Ekstraliga (Frauen)\, 20. Spieltag\, Auswärtsspiel.\nAns
+ toßzeit noch nicht veröffentlicht – 12:00 ist Platzhalter.\nQuelle: ht
+ tp://www.90minut.pl/liga/1/liga14769.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-2027-slask-wroclaw-legionistki-warszawa@slask-kalender
+DTSTAMP:20260801T000000Z
+DTSTART;TZID=Europe/Warsaw:20270526T120000
+DTEND;TZID=Europe/Warsaw:20270526T140000
+SUMMARY:Śląsk Wrocław – Legionistki Warszawa (Frauen\, Termin offen)
+DESCRIPTION:Orlen Ekstraliga (Frauen)\, 21. Spieltag\, Heimspiel.\nAnstoßz
+ eit noch nicht veröffentlicht – 12:00 ist Platzhalter.\nQuelle: http://
+ www.90minut.pl/liga/1/liga14769.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2026-2027-gornik-leczna-slask-wroclaw@slask-kalender
+DTSTAMP:20260801T000000Z
+DTSTART;TZID=Europe/Warsaw:20270605T120000
+DTEND;TZID=Europe/Warsaw:20270605T140000
+SUMMARY:Górnik Łęczna – Śląsk Wrocław (Frauen\, Termin offen)
+DESCRIPTION:Orlen Ekstraliga (Frauen)\, 22. Spieltag\, Auswärtsspiel.\nAns
+ toßzeit noch nicht veröffentlicht – 12:00 ist Platzhalter.\nQuelle: ht
+ tp://www.90minut.pl/liga/1/liga14769.html
+TRANSP:TRANSPARENT
+END:VEVENT
 END:VCALENDAR
